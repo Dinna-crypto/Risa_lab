@@ -1,0 +1,102 @@
+{
+  "event": "CampusFest 2025",
+  "event_dates": "2025-04-12 to 2025-04-13",
+  "history_window": "2025-01-15 to 2025-04-20",
+  "external_people": 3625,
+  "all_people": 3685,
+  "registrations": 2840,
+  "latest_registration_status_as_of_2025_04_20": {
+    "confirmed": 2540,
+    "cancelled": 183,
+    "waitlisted": 88,
+    "interested": 29
+  },
+  "deduplicated_checkin_events": 3370,
+  "verified_admitted_external_checkin_records": 3250,
+  "unique_external_attendees": 2050,
+  "campaign_attributed_unique_external_attendees": 1925,
+  "unattributed_or_non_campaign_external_attendees": 125,
+  "impressions": 1032918,
+  "clicks": 32188,
+  "reported_reach_sum": 668711,
+  "landing_page_sessions": 24736,
+  "registration_starts": 5574,
+  "marketing_spend_inr": 274000,
+  "latest_targets": {
+    "identified_external_people_goal": 3600,
+    "registration_goal": 3200,
+    "unique_external_visitors_goal": 2200,
+    "marketing_budget_inr": 300000
+  },
+  "identified_to_registration_ratio": 0.7834,
+  "registration_to_attendance_ratio": 0.7218,
+  "cost_per_unique_external_attendee_inr": 133.66,
+  "campaigns": [
+    {
+      "campaign": "Campus Ambassadors",
+      "identified_external": 600,
+      "registrations": 520,
+      "unique_external_attendees": 390,
+      "spend_inr": 42000,
+      "cost_per_attendee_inr": 107.69
+    },
+    {
+      "campaign": "Paid Social",
+      "identified_external": 960,
+      "registrations": 680,
+      "unique_external_attendees": 340,
+      "spend_inr": 93000,
+      "cost_per_attendee_inr": 273.53
+    },
+    {
+      "campaign": "Creator Partners",
+      "identified_external": 490,
+      "registrations": 350,
+      "unique_external_attendees": 175,
+      "spend_inr": 59000,
+      "cost_per_attendee_inr": 337.14
+    },
+    {
+      "campaign": "College Partnerships",
+      "identified_external": 500,
+      "registrations": 450,
+      "unique_external_attendees": 385,
+      "spend_inr": 31000,
+      "cost_per_attendee_inr": 80.52
+    },
+    {
+      "campaign": "Student Referrals",
+      "identified_external": 410,
+      "registrations": 350,
+      "unique_external_attendees": 275,
+      "spend_inr": 19000,
+      "cost_per_attendee_inr": 69.09
+    },
+    {
+      "campaign": "Organic Search",
+      "identified_external": 290,
+      "registrations": 250,
+      "unique_external_attendees": 195,
+      "spend_inr": 14000,
+      "cost_per_attendee_inr": 71.79
+    },
+    {
+      "campaign": "Community Groups",
+      "identified_external": 250,
+      "registrations": 200,
+      "unique_external_attendees": 165,
+      "spend_inr": 16000,
+      "cost_per_attendee_inr": 96.97
+    }
+  ],
+  "data_caveats": [
+    "All records are synthetic, per source Read me sheet.",
+    "The dataset does not specify a festival city; Bengaluru is a strategic proposal, not a source fact.",
+    "Marketing impressions, clicks, reported reach and sessions are aggregate activity totals and are not globally unique people.",
+    "Attendance is counted as unique external person_id with at least one deduplicated check-in event where result=admitted and verification=verified.",
+    "Multiple check-in scans by one person count once for unique attendance.",
+    "Campaign attribution uses People.first_campaign_id; it is observational and does not prove incremental causality.",
+    "125 unique external attendees have no first_campaign_id attribution in this file.",
+    "Latest registration status is selected per registration_id using the latest effective_at through 2025-04-20; statuses are not people counts."
+  ]
+}
